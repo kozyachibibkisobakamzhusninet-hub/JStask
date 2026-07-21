@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.spring {
+  background: #e6f8e2;
+  color: #2d5d3a;
+}
+
+body.summer {
+  background: #fff5b0;
+  color: #6f4e00;
+}
+
+body.autumn {
+  background: #f5d8b2;
+  color: #7b3f00;
+}
+
+body.winter {
+  background: #eaf7ff;
+  color: #24506b;
+}
+
+.container {
+  width: min(100%, 760px);
+  text-align: center;
+  padding: 32px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 2.2rem;
+}
+
+p {
+  margin: 0 auto 20px;
+  max-width: 560px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.season-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #ffffff;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.season-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.season-btn.active {
+  background: #2f6d4f;
+  color: white;
+}
+
+body.summer .season-btn.active {
+  background: #f3a63a;
+}
+
+body.autumn .season-btn.active {
+  background: #b85c1b;
+}
+
+body.winter .season-btn.active {
+  background: #69a8d1;
+}
